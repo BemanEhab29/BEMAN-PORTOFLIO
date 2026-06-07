@@ -1,0 +1,1 @@
+Upload profile image as public/profile/1.png and project images as 1.png and 2.png inside each project folder.
